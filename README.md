@@ -1,89 +1,86 @@
-Digital AI Meter
+# Digital AI Meter
 
-Digital AI Meter is an MLH-style MVP for monitoring utility consumption and detecting unusual electricity and water usage patterns in a simple, dashboard-driven interface.
+A utility-monitoring dashboard built with a FastAPI backend and a browser-based frontend. The application uses sample meter readings to explore consumption analytics, unusual-usage detection and short-term forecasting for electricity and water.
 
-This project combines a responsive frontend with a FastAPI backend to show consumption trends, AI-style insights, anomaly detection, forecasts, and utility alerts using simulated meter data.
+**Live demo:** https://digital-ai-meter.onrender.com
 
-Live demo
-Production URL: https://digital-ai-meter.onrender.com
+## Features
 
-Features
+- Dashboard summary for electricity and water consumption
+- Meter-level usage data and analytics
+- Detection of unusual consumption patterns
+- Short-term usage and cost estimates
+- Operational insights and recommendations
+- PDF report export from the reports interface
+- Optional Snowflake integration
 
-Electricity and water dashboard overview
+## Tech Stack
 
-AI usage score based on recent daily patterns
+| Layer | Technology |
+| --- | --- |
+| Backend | Python, FastAPI |
+| Frontend | HTML, CSS, JavaScript |
+| Data | CSV sample dataset |
+| Analytics | Python-based statistical analysis and optional Isolation Forest support |
+| Data warehouse integration | Snowflake connector |
+| Deployment | Render |
 
-Live-style consumption metrics and summary cards
+## Project Structure
 
-Unusual usage detection and alert summaries
-
-Appliance-level estimate breakdowns
-
-Forecasting for near-term usage and expected cost
-
-Usage analytics with period filters and comparisons
-
-Reports page with PDF export support
-
-Ask AI interaction for quick operational questions
-
-Mobile-friendly responsive interface
-
-Tech stack-
-
-Backend: FastAPI
-Frontend: HTML, CSS, JavaScript
-
-Data source: bundled CSV demo dataset
-
-Optional analytics: Snowflake-ready integration
-
-Deployment: Render
-
-Run locally on Windows
-cd Digital-AI-Meter--main
-
-python -m venv .venv
-.venv\Scripts\Activate.ps1
-
-pip install -r requirements.txt
-uvicorn app.main:app --reload
-
-Then open:
-
-http://127.0.0.1:8000
-
-Project structure
-
-
-Digital-AI-Meter--main/
-
+```text
+Digital-AI-Meter-/
 ├── app/
-
 │   ├── main.py
-
-│   ├── static/
-
-│   │   ├── index.html
-
-│   │   ├── app.js
-
-│   │   └── styles.css
-
-│   └── __init__.py
-
-
+│   └── static/
+│       ├── index.html
+│       ├── app.js
+│       └── styles.css
 ├── data/
-│   └── meter_data.csv
-├── README.md
 ├── requirements.txt
 ├── render.yaml
-├── test_snowflake.py
-└── .gitignore
+└── README.md
+```
 
+## Run Locally
 
-Demo data and assumptions
-The bundled sample data is simulated for demonstration purposes only. It contains 90 days of hourly electricity and water readings from July 10 through October 7, 2026, with the latest day partially populated.
+1. Clone the repository:
 
+   ```bash
+   git clone https://github.com/AbdulAahad-innov8/Digital-AI-Meter-.git
+   cd Digital-AI-Meter-
+   ```
 
+2. Create and activate a virtual environment:
 
+   ```bash
+   python -m venv .venv
+   ```
+
+   Windows PowerShell:
+
+   ```powershell
+   .venv\Scripts\Activate.ps1
+   ```
+
+3. Install dependencies:
+
+   ```bash
+   python -m pip install -r requirements.txt
+   ```
+
+4. Start the FastAPI server:
+
+   ```bash
+   uvicorn app.main:app --reload
+   ```
+
+5. Open http://127.0.0.1:8000 in your browser.
+
+## Data
+
+The repository includes sample meter readings for demonstration. The data is simulated and should not be treated as real utility or customer data.
+
+## Author
+
+**Abdul Aahad**  
+[GitHub Profile](https://github.com/AbdulAahad-innov8)
