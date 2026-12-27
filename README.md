@@ -4,6 +4,24 @@ A utility-monitoring dashboard built with a FastAPI backend and a browser-based 
 
 **Live demo:** https://digital-ai-meter.onrender.com
 
+## Screenshots
+
+### Usage Analytics
+
+![Usage Analytics](Screenshot%202026-12-27%20093400.png)
+
+### AI Insights
+
+![AI Insights](Screenshot%202026-12-27%20093504.png)
+
+### Consumption Trend
+
+![Consumption trend and time-slot analysis](Screenshot%202026-12-27%20093422.png)
+
+### Reports
+
+![Reports and PDF export](Screenshot%202026-12-27%20093527.png)
+
 ## Features
 
 - Dashboard summary for electricity and water consumption
